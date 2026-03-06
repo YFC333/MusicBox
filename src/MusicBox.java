@@ -19,6 +19,10 @@ public class MusicBox {
         this.songArtists = artists;
         
         // -- TODO
+        this.songTitle = title;
+        this.songAlbum = Album;
+        this.songGenre = genre;
+        this.songProducer = producer;
         /* Initialise  the rest of the variables in this Constructor block*/
     }
     
@@ -37,6 +41,28 @@ public class MusicBox {
     }
 
     // -- TODO
+    public String getSongTitle() {
+        return songTitle;
+    }
+
+    public String getSongAlbum() {
+        return songAlbum;
+    }
+
+    public String getSongGenre() {
+        return songGenre;
+    }
+
+    public String getSongProducer() {
+        return songProducer;
+    }
+
+    public String getSongMusicLabel() {
+        return songMusicLabel;
+    }
+    public int getNoAds() {
+        return noAds;
+    }
         /* Create the rest of "getters" for the remaining variables */
     
         /* The following method is complete. You don't have to do anything here. Just try to understand it. */
